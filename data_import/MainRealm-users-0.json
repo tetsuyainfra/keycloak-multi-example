@@ -1,0 +1,53 @@
+{
+  "realm": "MainRealm",
+  "users": [
+    {
+      "id": "ce89181b-963e-4416-94cf-812459d948e1",
+      "username": "user1",
+      "firstName": "user",
+      "lastName": "one",
+      "createdTimestamp": 1748264435097,
+      "enabled": true,
+      "credentials": [
+        {
+          "type": "password",
+          "value": "user1"
+        }
+      ],
+      "realmRoles": ["default-roles-mainrealm"],
+      "groups": []
+    },
+    {
+      "id": "ce89181b-963e-4416-94cf-812459d948e2",
+      "username": "user2",
+      "firstName": "user",
+      "lastName": "two",
+      "createdTimestamp": 1748264435097,
+      "enabled": true,
+      "credentials": [
+        {
+          "type": "password",
+          "value": "user2"
+        }
+      ],
+      "realmRoles": ["default-roles-mainrealm"],
+      "groups": []
+    },
+    {
+      "id": "ce89181b-963e-4416-94cf-812459d948e3",
+      "username": "user3",
+      "firstName": "user",
+      "lastName": "three",
+      "createdTimestamp": 1748264435097,
+      "enabled": true,
+      "credentials": [
+        {
+          "type": "password",
+          "value": "user3"
+        }
+      ],
+      "realmRoles": ["default-roles-mainrealm"],
+      "groups": []
+    }
+  ]
+}

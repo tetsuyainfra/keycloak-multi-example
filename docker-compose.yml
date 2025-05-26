@@ -1,0 +1,50 @@
+services:
+  keycloak-main:
+    image: quay.io/keycloak/keycloak:latest
+    # image: quay.io/keycloak/keycloak:26.2
+    pull_policy: every_12h
+    volumes:
+      - ./hosttmp:/tmp/hosttmp
+      - vol_keycloak-main:/opt/keycloak/data
+      - ./data_import:/opt/keycloak/data/import
+
+    ports:
+      - 18080:8080
+    environment:
+      KC_BOOTSTRAP_ADMIN_USERNAME: admin
+      KC_BOOTSTRAP_ADMIN_PASSWORD: admin
+      KC_HOSTNAME: keycloak-main.docker.internal
+      # KEYCLOAK_IMPORT: /tmp/realm-export.json
+      # KEYCLOAK_IMPORT: /opt/keycloak/data/import/realm-config.json
+      TZ: Asia/Tokyo
+    networks:
+      - multi-keycloak
+    command:  start-dev
+
+  # keycloak-sub:
+  #   image: quay.io/keycloak/keycloak:latest
+  #   # image: quay.io/keycloak/keycloak:26.2
+  #   pull_policy: every_12h
+  #   volumes:
+  #     - vol_keycloak-sub:/opt/keycloak/data
+  #   ports:
+  #     - 28080:8080
+  #   environment:
+  #     KC_BOOTSTRAP_ADMIN_USERNAME: admin
+  #     KC_BOOTSTRAP_ADMIN_PASSWORD: admin
+  #     KC_HOSTNAME: keycloak-sub.docker.internal
+  #     TZ: Asia/Tokyo
+  #   networks:
+  #     - multi-keycloak
+  #   command:  start-dev
+
+networks:
+  multi-keycloak:
+    name: multi-keycloak
+    driver: bridge
+
+
+volumes:
+  vol_keycloak-main:
+  # vol_keycloak-sub:
+
