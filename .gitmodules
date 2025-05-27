@@ -1,3 +1,0 @@
-[submodule "express-auth-example"]
-	path = express-auth-example
-	url = https://github.com/nextauthjs/express-auth-example
