@@ -1,0 +1,18 @@
+
+http://keycloak-main.docker.internal:18080/realms/MainRealm/account/ 	
+admin/adminでログイン
+
+1. Realm作成
+ - MainRealm
+
+2. Realmの設定
+- Configrue - Realm settings -> Login
+  - User registration : ON
+  - Email settings - Login with email : OFF
+- Configrue - Realm settings -> User Profile
+  - email -> Edit
+    - Required field: OFF
+    
+
+3. MainRealmでユーザー登録
+  http://keycloak-main.docker.internal:18080/realms/MainRealm/account/ 	
